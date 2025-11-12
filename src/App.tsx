@@ -1,6 +1,6 @@
-import Navbar from "./components/layout/Navbar"
+import Card from "./components/layout/Card"
 const App = () => {
     return (
-        <
+        
     )
 }
